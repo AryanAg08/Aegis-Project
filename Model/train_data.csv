@@ -1,0 +1,31 @@
+subject,body,sender,phish,folder,important
+Team daily standup,Reminder: daily standup at 10:30 AM in Zoom. Agenda: updates and blockers.,devteam@acme.com,0,updates,0
+Invoice for March,"Dear customer, attached is your invoice for March. Please review and confirm.",billing@trustedvendor.com,0,finance,0
+Welcome to Acme Cloud,Thanks for signing up — your account is active. Visit our dashboard to get started.,noreply@acmecloud.com,0,inbox,0
+Interview scheduled with Acme,We'd like to invite you to interview on Monday at 3PM. Join via Google Meet: https://meet.google.com/aaa-bbb-ccc,recruiter@acme.com,0,hr,1
+Your expense report,Please submit your expense receipts by Friday using the company portal.,hr@acme.com,0,finance,0
+Project kickoff notes,Attached are notes from today's kickoff. Action items assigned to team leads.,pm@acme.com,0,inbox,0
+Password change confirmation,"Your password was successfully changed. If you did not request this, contact support.",support@acme.com,0,updates,0
+Weekly newsletter — product updates,This week's release highlights include performance improvements and new dashboard charts.,newsletter@acme.com,0,promotions,0
+Calendar invite: Design review,Please accept the calendar invite for the design review on Tuesday.,designer@acme.com,0,inbox,0
+Workshop: Cloud security,Join the workshop on Thursday 11 AM. Zoom link will be sent to registered attendees.,events@acme.com,0,updates,0
+Meeting notes — client call,Notes from today's client call attached. Follow up with deliverables by Thursday.,consultant@partners.com,0,inbox,0
+Your subscription renewal,Your subscription will renew on May 5. No action required unless you want to cancel.,billing@service.com,0,finance,0
+Security alert — new device signed in,"We detected a sign-in on a new device. If this wasn't you, reset your account password.",security@service.com,0,updates,0
+Invitation: campus tech talk,"Join our campus tech talk next Wednesday. Speakers: Alice, Bob. Google Meet: https://meet.google.com/xyz-1234",events@college.edu,0,updates,1
+Re: onboarding documents,Please find attached the onboarding documents and policy acknowledgements.,hr@company.com,0,hr,0
+Payment receipt,Thanks — we've received your payment. Receipt attached.,payments@vendor.com,0,finance,0
+Reminder: submit timesheet,Submit your timesheet by midnight Sunday to avoid delays in payroll.,payroll@company.com,0,updates,0
+Family event photos,Sharing photos from the weekend. Enjoy!,friend@example.com,0,inbox,0
+Course enrollment confirmation,You have been enrolled in 'Advanced ML'. Course starts June 1.,courses@university.edu,0,updates,0
+Recruiter: follow-up on application,Following up on your application — please propose times.,talent@startup.com,0,hr,1
+Action required: Verify your account,"Dear user, we've detected suspicious activity. Verify your account now at http://secure-verification.example/verify to avoid suspension.",support@secure.example,1,inbox,0
+Password Reset Request,Click here to reset your password: http://reset-password.example/reset. This link expires in 24 hours.,no-reply@accounts.example,1,inbox,0
+Invoice Overdue — Payment Needed,Your invoice is overdue. Pay now at http://pay.example/invoice?id=12345 to avoid late fees.,billing@fakebank.example,1,finance,0
+Urgent: PayPal charge dispute,We noticed an unusual charge. Confirm your payment details here: http://paypal-secure.example/confirm,service@paypal.example,1,inbox,0
+Office 365: Mailbox Full,Your mailbox is almost full. Click to increase storage: http://office.example/upgrade,admin@office.example,1,updates,0
+Confirm your bank details,Please confirm your bank account details here: http://bank.example/confirm to continue receiving transfers.,payments@bank.example,1,finance,0
+Congratulations! You've won a prize,Claim your prize by clicking http://prize.example/claim and entering your details.,promo@lottery.example,1,promotions,0
+Security Alert: Account Compromised,We detected a breach. Reset immediately: http://secure-update.example/reset,security@service.example,1,updates,0
+New voicemail received,You have a new voicemail. Listen here: http://voicemail.example/play,voicemail@service.example,1,inbox,0
+Unusual sign-in attempt,Someone tried to sign in. Review this activity: http://signin.example/review,alerts@platform.example,1,updates,0
